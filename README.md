@@ -26,6 +26,18 @@ Instead of simply summarizing what a founder says, AI Pitch Auditor asks:
 
 ---
 
+## 📸 Screenshots
+
+![Landing](docs/screenshots/landing.png)
+
+![Verification pipeline](docs/screenshots/pipeline.png)
+
+![Analyzing a pitch](docs/screenshots/analyzing.png)
+
+![Claim analysis](docs/screenshots/results.png)
+
+---
+
 ## 💡 What Problem Does It Solve?
 
 Startup pitches are full of numbers and claims:
